@@ -1,0 +1,191 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #FBE4D8;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(to top, #2B124C, #522B5B, #854F6C, #DFB6B2);
+  background-attachment: fixed;
+}
+
+a {
+  color: #DFB6B2;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: #FBE4D8;
+}
+
+.container {
+  padding: 30px 40px;
+  background-color: rgba(25, 0, 25, 0.7);
+  width: clamp(300px, 80%, 700px);
+  border-radius: 12px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4);
+  text-align: center;
+  margin: 20px auto;
+  backdrop-filter: blur(5px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.container h1 {
+  color: #FBE4D8;
+  margin-bottom: 25px;
+  font-size: 2.5em;
+  letter-spacing: 1px;
+}
+
+.container h3 {
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+.container h3 a {
+  text-decoration: none;
+  padding: 12px 25px;
+  background-color: #522B5B;
+  border-radius: 8px;
+  color: #FFFFFF;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+  transition: background-color 0.3s ease, color 0.3s ease, transform 0.2s ease;
+  display: inline-block;
+}
+
+.container h3 a:hover {
+  background-color: #854F6C;
+  color: #FBE4D8;
+  transform: translateY(-2px);
+}
+
+.container table {
+  width: 100%;
+  margin: 30px auto;
+  border-collapse: collapse;
+  background-color: rgba(255, 255, 255, 0.05);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.container table th, 
+.container table td {
+  padding: 15px;
+  text-align: left;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  color: #FBE4D8;
+}
+
+.container table th {
+  background-color: #2B124C;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: #DFB6B2;
+}
+
+.container table tr:last-child td {
+  border-bottom: none;
+}
+
+.container table tr:hover {
+  background-color: rgba(255, 255, 255, 0.08);
+}
+
+.container table tr td a {
+  color: #DFB6B2;
+  font-weight: 500;
+}
+
+.container table tr td a:hover {
+  color: #FBE4D8;
+}
+
+.container table tr td input, 
+.container table tr td textarea {
+  border: solid 1px #522B5B;
+  padding: 10px 15px;
+  border-radius: 6px;
+  width: calc(100% - 30px);
+  color: #FBE4D8;
+  background-color: rgba(255, 255, 255, 0.05);
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.container table tr td input:focus, 
+.container table tr td textarea:focus {
+  border-color: #DFB6B2;
+  box-shadow: 0 0 8px rgba(223, 182, 178, 0.5);
+  outline: none;
+}
+
+.container table tr td button,
+.container form button,
+.container table tr td input[type="submit"] {
+  border: none;
+  background-color: #522B5B;
+  border-radius: 8px;
+  text-transform: uppercase;
+  color: #FFFFFF;
+  margin: 10px 5px;
+  padding: 12px 25px;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  display: inline-block;
+}
+
+.container table tr td button:hover,
+.container form button:hover,
+.container table tr td input[type="submit"]:hover {
+  background-color: #854F6C;
+  transform: translateY(-2px);
+}
+
+.container form button[type="submit"] {
+  background-color: #9C333E;
+  border: 1px solid #70252D;
+}
+
+.container form button[type="submit"]:hover {
+  background-color: #B24B57;
+}
+
+.container table tr td form button {
+  background: none;
+  border: none;
+  color: #DFB6B2;
+  padding: 0;
+  margin: 0;
+  text-transform: capitalize;
+  font-weight: normal;
+  font-size: 1em;
+}
+
+.container table tr td form button:hover {
+  color: #FBE4D8;
+  background: none;
+  transform: none;
+  text-decoration: underline;
+}
+
+.error-message {
+  color: #FBE4D8;
+  background-color: #9C333E;
+  padding: 10px;
+  border-radius: 5px;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.container div {
+  color: #DFB6B2;
+  margin-top: 20px;
+  font-style: italic;
+}
